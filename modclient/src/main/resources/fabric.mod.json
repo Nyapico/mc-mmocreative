@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mmocreative",
+	"version": "${version}",
+	"name": "MMOCreative",
+	"description": "Adds a vanilla creative-inventory tab that lists MMOItems items, served by the MMOCreativeBridge server plugin.",
+	"authors": ["Nyapico_"],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/mmocreative/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.mmocreative.client.MmoCreativeClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "mmocreative.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

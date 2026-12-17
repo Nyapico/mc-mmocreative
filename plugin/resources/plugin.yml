@@ -1,0 +1,12 @@
+name: MMOCreativeBridge
+version: 0.1.0
+main: dev.shiba.mmocreative.MMOCreativeBridge
+api-version: '1.21'
+author: Nyapico_
+description: MMOItems のアイテムをバニラのクリエイティブタブに出す Fabric MOD の相棒。カタログ送信と取り出し差し替えだけを担う。
+# MMOItems はカタログ生成と本物生成に必須。MythicLib は MMOItems の依存。
+depend:
+  - MMOItems
+  - MythicLib
+# SRPG が居れば呪文スクロールのタブを足す。**無くても動く**（SrpgScrolls が丸ごと外れる）
+softdepend: [SRPG, MythicMobs]

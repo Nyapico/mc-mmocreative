@@ -1,0 +1,27 @@
+# ビルド成果物
+modclient/build/
+modclient/.gradle/
+modclient/run/
+plugin/out/
+*.jar
+!modclient/gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# JVM
+hs_err_*.log
+*.hprof
+
+# 退避したもの。**追跡しない**（/opt/mcrpg と同じ決まり）。
+# 変更前のバックアップは `.bak-<日付>-<用途>` で取るので、放っておくと
+# 同じファイルの古い版がリポジトリに溜まっていく
+backup/
+*.bak
+*.bak-*
+.bak-*/
